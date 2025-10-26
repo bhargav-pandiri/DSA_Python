@@ -1,0 +1,64 @@
+#list is an orderd liner data Structures
+
+# Can contain duplicate items
+# Mutable: items can be modified, replaced, or removed
+# Ordered: maintains the order in which items are added
+# Index-based: items are accessed using their position (starting from 0)
+# Can store mixed data types (integers, strings, booleans, even other lists)
+
+arr = [1,2,3,4]  # using square brackets
+print("Normal", arr)
+
+#using list() function
+arr2 = list((1,2,3,4))
+print("()", arr2)
+
+arr3 = list([1,2,3,4])
+print("[]", arr3)
+
+arr4 = list({1,2,3,4})
+print("{}", arr4)
+
+#  ERROR list expected at most 1 argument, got 4 
+# arr5 = list(1,2,3,4) 
+# print("open",arr5)
+
+# invalid syntax
+# arr6 = list(<1,2,3,4>)
+# print("crazy", arr6)
+
+li = [1,2,3,4]
+arr7 = list(li)
+print("another list", arr7)
+
+li = [[1,2,3,4]]
+arr7 = list(li)
+print("another list", arr7)
+
+#accessing elements with index 
+print(arr[1])
+print(arr[-1])
+print(arr[10:])
+print(arr[::-1]) # reverse
+print(arr[1:4:2])# with step we can have longer steps while walking
+print(arr[-1:-2]) # while return empty list as it moves rightside
+print(arr[-1:-3:-1]) # we can use negative signs but with step value
+
+#fun fact
+arr = [10, 20, 30, 40]
+# print(arr[10])      # ❌ IndexError
+print(arr[1:10])    # ✅ [20, 30, 40]
+print(arr[-10:2])   # ✅ [10, 20]
+print(arr[10:])     # ✅  []
+
+
+
+
+arr.append(5)
+print(arr)
+# arr.extend(6)
+# print(arr)
+arr.extend([1,2,3])
+print(arr)
+arr.extend({12,23,34})
+print(arr)
