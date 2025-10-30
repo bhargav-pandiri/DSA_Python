@@ -1,0 +1,42 @@
+def binary_search(arr, el, low, high):
+   
+    mid = (low + high)//2
+    
+    if arr[mid] == el:
+        return mid
+    elif arr[mid] > el:
+        return binary_search(arr,el,low,mid-1)
+    else:
+        return binary_search(arr, el,mid + 1,high)
+
+
+
+li = [1,2,3,4,5,6,7]
+va = binary_search(li, 5, 0, len(li) - 1)
+print(va)
+
+
+
+def binary_search(arr, el):
+    low = 0
+    high = len(arr) - 1
+    
+    while low <= high :
+        mid = (low + high)//2
+    
+        if arr[mid] == el:
+            return  mid
+        elif arr[mid] > el:
+            high = mid -1
+        else:
+            low = mid+ 1
+            
+    return -1
+
+
+
+li = [1,2,3,4,5,6,7]
+va = binary_search(li, 0)
+print(va)
+
+#binary search
