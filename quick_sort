@@ -1,0 +1,16 @@
+def quicksort(arr):
+    if len(arr) <= 1:
+        return arr
+    else:
+        mid = len(arr)//2
+        pivot = arr[mid]
+        left = [ x for x in arr if x < pivot]
+        middle = [ x for x in arr if x == pivot]
+        right = [ x for x in arr if x > pivot]
+        
+        return quicksort(left)+middle + quicksort(right)
+# Example usage:
+my_list = [5, 2, 8, 1, 9, 4, 7, 3, 6]
+sorted_list = quicksort(my_list)
+print(f"Original list: {my_list}")
+print(f"Sorted list: {sorted_list}")
